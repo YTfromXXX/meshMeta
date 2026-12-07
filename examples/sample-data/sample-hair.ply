@@ -1,0 +1,16 @@
+ply
+format ascii 1.0
+comment synthetic sample hair asset; illustrative data only
+element vertex 5
+property float x
+property float y
+property float z
+property uchar red
+property uchar green
+property uchar blue
+end_header
+0.00 0.00 0.00 72 43 28
+0.10 0.25 0.02 78 46 30
+0.18 0.50 0.04 83 49 32
+0.12 0.75 0.06 88 53 35
+0.02 1.00 0.08 92 56 37

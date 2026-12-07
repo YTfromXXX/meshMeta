@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://meshmeta.dev/schemas/meshmeta.schema.json",
+  "title": ".meshmeta provenance manifest",
+  "type": "object",
+  "required": ["format", "version", "asset", "leaves", "merkleRoot"],
+  "properties": {
+    "format": { "const": "meshmeta" },
+    "version": { "type": "string", "minLength": 1 },
+    "asset": {
+      "type": "object",
+      "required": ["id", "kind"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "kind": { "enum": ["lego", "ply", "spatial", "other"] },
+        "mediaType": { "type": "string" },
+        "source": { "type": "string" },
+        "metadata": { "type": "object" }
+      },
+      "additionalProperties": true
+    },
+    "genesis": {
+      "type": "object",
+      "properties": {
+        "createdAt": { "type": "string", "format": "date-time" },
+        "coCreators": { "type": "array", "items": { "type": "string" } },
+        "perspective": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "leaves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "payload"],
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "enum": ["lego-block", "ply-vertex", "ply-chunk", "observation"] },
+          "payload": {},
+          "perspective": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "merkleRoot": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "receipts": { "type": "array", "items": { "type": "object" } }
+  },
+  "additionalProperties": true
+}

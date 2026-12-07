@@ -1,0 +1,15 @@
+{
+  "name": "meshmeta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Merkle-backed provenance and verification scaffold for LEGO simulations and 3D asset data.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "tsx examples/sim-lego-to-ply.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

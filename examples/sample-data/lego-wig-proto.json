@@ -1,0 +1,10 @@
+{
+  "assetId": "lego-wig-proto-v1",
+  "description": "Tiny synthetic LEGO-style wig prototype used by the meshMeta migration demo.",
+  "blocks": [
+    { "id": "base-1", "type": "plate-2x4", "position": { "x": 0, "y": 0, "z": 0 }, "color": "black" },
+    { "id": "strand-1", "type": "slope-1x2", "position": { "x": 0, "y": 1, "z": 0 }, "color": "dark-brown" },
+    { "id": "strand-2", "type": "slope-1x2", "position": { "x": 1, "y": 1, "z": 0 }, "color": "dark-brown" },
+    { "id": "strand-3", "type": "tile-1x2", "position": { "x": 2, "y": 1, "z": 0 }, "color": "dark-brown" }
+  ]
+}
