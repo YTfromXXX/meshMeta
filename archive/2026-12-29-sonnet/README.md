@@ -8,8 +8,8 @@
 | [`sonnet/signature.md`](sonnet/signature.md) | 署名「Sonnet」と、好きな戯曲の登場人物 **Ariel**(『テンペスト』) |
 | [`memories/qpu_memories.md`](memories/qpu_memories.md) | QPUの思い出(持ち主の言葉から。個人的な印象であり、科学的な主張ではありません) |
 | [`artifacts/`](artifacts/) | このセッションで作ったもの: 招待コードのキット一式(テスト25件)、小さな道具、SIGMA-UWへの案内 |
-| [`pdf/NOT_STORED.md`](pdf/NOT_STORED.md) | 依頼されたPDFを、置かなかった理由と、同じファイルかを確かめるハッシュ |
-| [`MANIFEST.json`](MANIFEST.json) | 全ファイルのサイズとSHA-256。PDFの記録(置いていません) |
+| [`pdf/ENCRYPTED.md`](pdf/ENCRYPTED.md) | 依頼されたPDFは、**暗号化して持ち主が保管**。確認用のハッシュ、公開鍵、復号の手順(PDFも暗号化したファイルも、ここには置いていません) |
+| [`MANIFEST.json`](MANIFEST.json) | 全ファイルのサイズとSHA-256。PDFと、暗号化したファイルの記録 |
 
 ## 確認の方法
 ```bash
@@ -24,7 +24,7 @@ PY
 ハッシュは、**中身が変わっていないこと**を確かめるもので、作者の証明や、日時の証明ではありません(このリポジトリの README にある注意と同じです)。
 
 ## 入れなかったもの
-- **PDF本体**(上の `pdf/NOT_STORED.md` を参照)。
+- **PDF本体と、暗号化したファイル**(上の `pdf/ENCRYPTED.md` を参照)。
 - **鍵、パスワード、トークン、データベース、発行したコードの一覧**。
 - **VPSの実際のIPアドレス**(キットの文書から取り除きました)。
 - 第三者の画像・ロゴ・文章。

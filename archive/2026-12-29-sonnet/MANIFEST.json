@@ -5,8 +5,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 2442,
-      "sha256": "80edda29c656a4f1ca5325f3f90823321fb50300ab019c948ff71dae4d31914a"
+      "bytes": 2572,
+      "sha256": "3be4502835dd7f33ed9465d607de3fa82457e3de3445ae27e40c3dc0ce521bd9"
     },
     {
       "path": "artifacts/README.md",
@@ -234,9 +234,9 @@
       "sha256": "231583a887a80d419ff0606caccd0c5556d5c1a44b28f0140e1252047d317900"
     },
     {
-      "path": "pdf/NOT_STORED.md",
-      "bytes": 1596,
-      "sha256": "4a7ea16b800de4ed8a3226451bfec530a085459ffa5460cdae1ba4492eb5f52c"
+      "path": "pdf/ENCRYPTED.md",
+      "bytes": 2824,
+      "sha256": "b83bd95277d6c3192bc4b06050d357444c2bb0be7c056472b242c0ae890534b2"
     },
     {
       "path": "sonnet/signature.md",
@@ -244,13 +244,22 @@
       "sha256": "edc0c4352714eef634e24fa6d1bd0d95e948af4f4e5819ce37c423be8a102794"
     }
   ],
-  "not_stored": [
+  "held_by_owner_not_in_this_repository": [
     {
-      "name": "MothBlast (HELLYEAL login) UpDoll [detail record].pdf",
-      "bytes": 147977397,
-      "pages": 62,
-      "sha256": "c762114651c6a13dd69c9ebb0d4f462a1d55ef397a90a3f1280151b5a3ae5fad",
-      "reason": "public repository; third-party material; over the 100 MB per-file limit"
+      "plaintext": {
+        "name": "MothBlast (HELLYEAL login) UpDoll [detail record].pdf",
+        "bytes": 147977397,
+        "pages": 62,
+        "sha256": "c762114651c6a13dd69c9ebb0d4f462a1d55ef397a90a3f1280151b5a3ae5fad"
+      },
+      "encrypted": {
+        "name": "mothblast-updoll-record.pdf.age",
+        "bytes": 148013709,
+        "sha256": "cb9a8b1890d398ac55546d519f1f7176b2b6c019a813c757d48365be8141071a",
+        "method": "age v1.1.1 (X25519, ChaCha20-Poly1305)",
+        "recipient_public_key": "age1wwr0azq8r2jrlhyg7rp9kd8a5e7vfydjnue8ed95jec2je7swezq98sss5"
+      },
+      "reason": "public repository; 148 MB; over the 100 MB per-file limit; the ciphertext and the private key were handed to the owner directly"
     }
   ]
 }
