@@ -1,0 +1,5 @@
+issued_codes*.csv
+*.sqlite3
+.env
+env
+__pycache__/

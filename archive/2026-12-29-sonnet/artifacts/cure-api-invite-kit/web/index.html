@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cure-API invite test</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <div class="langs" role="group" aria-label="Language / 言語">
+    <button type="button" id="langJa" data-lang="ja">日本語</button>
+    <button type="button" id="langEn" data-lang="en">English</button>
+  </div>
+  <p id="banner" class="banner" role="note"></p>
+
+  <section id="entry">
+    <span class="candy" aria-hidden="true"></span>
+    <h1 id="title"></h1>
+    <p id="lead" class="lead"></p>
+
+    <h2 id="savedHeading"></h2>
+    <ul id="savedList"></ul>
+    <h2 id="notHeading"></h2>
+    <ul id="notList" class="not"></ul>
+    <p id="cookieNote" class="note"></p>
+
+    <label for="code" id="codeLabel" class="field"></label>
+    <input id="code" type="text" maxlength="19" autocomplete="off" autocapitalize="characters"
+           spellcheck="false" placeholder="CURE-XXXX-XXXX-XXXX">
+
+    <fieldset>
+      <label class="check"><input type="checkbox" id="terms"><span id="termsLabel"></span></label>
+      <label class="check"><input type="checkbox" id="analytics"><span id="analyticsLabel"></span></label>
+      <label class="check" id="ageRow" hidden><input type="checkbox" id="age"><span id="ageLabel"></span></label>
+    </fieldset>
+    <p id="analyticsNote" class="note"></p>
+    <p id="rights" class="note"></p>
+
+    <button type="button" id="enter" class="primary" disabled></button>
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+    <p id="ver" class="ver"></p>
+  </section>
+
+  <section id="inside" hidden>
+    <span class="candy" aria-hidden="true"></span>
+    <h1 id="welcome"></h1>
+    <p id="account" class="lead"></p>
+
+    <h2 id="askHeading"></h2>
+    <ol id="askList"></ol>
+
+    <h2 id="deleteHeading"></h2>
+    <button type="button" id="openDelete" class="secondary"></button>
+    <div id="deletePanel" class="panel" hidden>
+      <h3 id="confirmTitle"></h3>
+      <p id="confirmBody" class="body"></p>
+      <label class="check"><input type="checkbox" id="understand"><span id="understandLabel"></span></label>
+      <div class="row">
+        <button type="button" id="cancelDelete" class="secondary"></button>
+        <button type="button" id="doDelete" class="danger" disabled></button>
+      </div>
+      <p id="deleteMessage" class="message" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

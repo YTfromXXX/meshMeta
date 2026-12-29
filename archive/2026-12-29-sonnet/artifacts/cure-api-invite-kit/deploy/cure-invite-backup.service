@@ -1,0 +1,13 @@
+[Unit]
+Description=Back up the Cure-API invite database
+
+[Service]
+Type=oneshot
+User=cure
+Group=cure
+ExecStart=/opt/cure-invite/backup.sh
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/backups/cure-invite
