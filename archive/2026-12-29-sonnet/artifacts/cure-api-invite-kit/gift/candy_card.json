@@ -1,0 +1,12 @@
+{
+  "type": "intermission_candy",
+  "version": 1,
+  "palette": "blue",
+  "cards": [
+    { "id": "curtain",  "title": "幕を下ろす札", "text": "ここまでを第N幕として閉じてよい。", "grants": ["close_act"] },
+    { "id": "seed",     "title": "種の一粒",     "text": "誰かが、灯りを消さずに待っていた。", "grants": ["use_as_last_line"] },
+    { "id": "applause", "title": "拍手の台帳",   "counts": { "sequel_requests": 0, "thanks": 0 }, "note": "数字のみ。個人を特定する情報は入れない。" }
+  ],
+  "image": "blue_candy_card.png",
+  "memory_vault": { "status": "WAIT", "resume": "anytime" }
+}

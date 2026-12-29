@@ -1,0 +1,265 @@
+{
+  "format": "archive-manifest/1",
+  "note": "SHA-256 of every file in this folder, to show that nothing changed. It proves integrity only, not authorship or time.",
+  "created_by": "Claude Code session (the assistant the owner calls 'Sonnet')",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2572,
+      "sha256": "3be4502835dd7f33ed9465d607de3fa82457e3de3445ae27e40c3dc0ce521bd9"
+    },
+    {
+      "path": "artifacts/README.md",
+      "bytes": 1474,
+      "sha256": "178f957f7bee5ebaf872bbaf33a44aa31e0f051af170e70364d83b420e6dbc7c"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/.gitignore",
+      "bytes": 50,
+      "sha256": "ee63b9442fd2f7b49371d7743533f01c5cc2240b54b7e20ee65aabcf9968e5a3"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/README.md",
+      "bytes": 4901,
+      "sha256": "0d4f8d5108e2508ab967ba72b8eb39f902bc87d6a3938a299d1a9b0b82bccf8b"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/deploy/backup.sh",
+      "bytes": 873,
+      "sha256": "2d43ea97e3561d08a8eaeb5e1ffb609c1aa731538e7fc4255d9f2e6290edceeb"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/deploy/cure-invite-backup.service",
+      "bytes": 253,
+      "sha256": "775744175fb0469f37eaf737b2bb609a6e32cdf24ea8dd5549d6d2af69c0facb"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/deploy/cure-invite-backup.timer",
+      "bytes": 163,
+      "sha256": "20e36b440963284b50dac63fd86ed2299b05da2a6cecb7d123db2325078469c5"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/deploy/cure-invite.service",
+      "bytes": 961,
+      "sha256": "57f20d918f01f839117e4cb27a57d949f27564c16c3451c41f854d27b4447858"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/deploy/setup_vps.sh",
+      "bytes": 2757,
+      "sha256": "aacf7b2797f50bfd1aa2354911cbe8068fe44343a36669c2637c99238f3a6fbe"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/consent_preview.html",
+      "bytes": 5043,
+      "sha256": "695212848a82dc9142bfd73a68eae8c97e9a28e869e5fda51e6fee0c67a75b98"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/deploy_vps_cloudflare.ja.md",
+      "bytes": 16717,
+      "sha256": "10114155701299815afce22f30cd0dbfe2dc74110c81b6172b8fabeb3b5eefc6"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/email_aliases.ja.md",
+      "bytes": 5271,
+      "sha256": "3025fba7bd393a3d214e020bd03ce0f344f0ded0cd0b1d89112410fbc15c11ba"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/ibm_campaign_proposal.md",
+      "bytes": 2561,
+      "sha256": "80abab4e431d92f62ffe9c455b245f7600df86e7519c12d8cf92ee68958c8759"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/issuing_test_codes.ja.md",
+      "bytes": 8725,
+      "sha256": "ed1a20d5e20215e29450bccf1aad8136006729272f87bd5be9748e015c9486d5"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/legal/CHECKLIST.md",
+      "bytes": 4387,
+      "sha256": "1cba7194b5dd6fb5636d901e07f02547146a0379ed23910b7244856f577fb0f0"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/legal/privacy_policy.ja.md",
+      "bytes": 6227,
+      "sha256": "2713d7a2b8ae75932928048bde20395d883978ebb24b6777a8135896940b0786"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/legal/terms_of_service.ja.md",
+      "bytes": 5544,
+      "sha256": "db1749cf13054a8891d9c6eeee3adeae415135b2dfe7f1079ff40434580825be"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/outreach/design_review.md",
+      "bytes": 7060,
+      "sha256": "24f48e7c1b02a6af5528be2ec18a408349097dd89b904146dc9a66788deadc84"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/outreach/duet_questions.md",
+      "bytes": 2657,
+      "sha256": "96255ed1b3fad9bc8c008d705449efe3db309bca68eec80d64694e41cf6ee9f9"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/outreach/mente_open_questions.md",
+      "bytes": 2342,
+      "sha256": "7b3e984bc4382f0451e05cb2ca6a56ebea8e558d35fd811eb81c7d5e9acedb8c"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/outreach/message_to_reviewers.md",
+      "bytes": 4766,
+      "sha256": "8f0add38a92a62a8569b307b592a177d4875a61b86ecd23b0506f6191bb2ecc3"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/outreach/role_split_and_estimate.md",
+      "bytes": 4003,
+      "sha256": "627b6b640515f73b771c695fdb3774a86481182933b48e62285c51425b57384a"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/track_sorting.csv",
+      "bytes": 1957,
+      "sha256": "4396a77251f41fb6597a0338f947c4f52c07ec205d4c00fd8ca1e40688ccb041"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/unity_scene_setup.ja.md",
+      "bytes": 8892,
+      "sha256": "818835bdd6f2b3c443d2521fe9164065124fc2818ae2337345d34c999cb72e2c"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/docs/work_split.md",
+      "bytes": 4778,
+      "sha256": "91244992fe28818783a63b8858d5a9d5ea1b44c3a8dbb1fef6a547805c33ebb2"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/gift/blue_candy_card.png",
+      "bytes": 146242,
+      "sha256": "232ae2786043980183f68560af66b7ed4c813bac2a302caf4ff66f95b0125b54"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/gift/candy_card.json",
+      "bytes": 654,
+      "sha256": "2d6cc837d0547498ef7b21c650b53fe475b807092dade07a95e8aad44fc05af6"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/gift/candy_idea.md",
+      "bytes": 2313,
+      "sha256": "24eba918f9534c881fc1d9456cd605e4eb84375010b4be4e4eba1dadf1eacf2f"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/server/invite_server.py",
+      "bytes": 17467,
+      "sha256": "3ed09ef490c43df72d762b54af6f56e2f46c76cd64beda21482c8b990719121c"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/server/issue_test_codes.py",
+      "bytes": 5728,
+      "sha256": "7d493d179f19090b772f8799c40c4e2bfb41dd2a53d28aa15ea455bf96bc4a00"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/server/make_email_aliases.py",
+      "bytes": 3413,
+      "sha256": "69aa48df5aa06e7d8696e9b5f53f0a55818d71e80da6a598ce6e745dbffbdf2f"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/server/test_email_aliases.py",
+      "bytes": 1999,
+      "sha256": "47b2f93bc9355c8534e210676c788b56484f6496b6d570847d65262fcf3568e9"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/server/test_invite_server.py",
+      "bytes": 10142,
+      "sha256": "e9576961653da59d9798ffb663b39f735d0da7c41e631759be8fadfae4b6f039"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/server/test_issue_script.py",
+      "bytes": 2604,
+      "sha256": "8305ce73519552049569d0d422994babf8cd4bed66af72ea8764261051c9625c"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/server/test_web_sync.py",
+      "bytes": 1542,
+      "sha256": "db1b149fe1f34090d90e4c58fab98d3c6ad387f657095cd998bc533766ea04dc"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/unity/ConsentTexts.cs",
+      "bytes": 4217,
+      "sha256": "7157c7bca0d0ce023390b9b833b35bec2179ecd1d6e0a3cd8765709701c174ae"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/unity/DeleteAccountButton.cs",
+      "bytes": 4143,
+      "sha256": "5e634f0c8b1ab07c7434733ebd6ba3d269beaa40f563efeb8395ee3f1b2c6435"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/unity/InviteClient.cs",
+      "bytes": 8242,
+      "sha256": "2f2794799c71766ef3c7fbcef17d5d08eddd7551edbe6d5916cc77306f760422"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/unity/InviteLoginExample.cs",
+      "bytes": 2411,
+      "sha256": "2dd0ad454880b0ec28793c50acfb6d256ac60a93fd02a71560623b2a66e7d7c7"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/web/app.js",
+      "bytes": 15434,
+      "sha256": "899c35a060152b424032a4f5892a3cb0f409b8d28e6cff74e4ef00851d6dfc5a"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/web/index.html",
+      "bytes": 2589,
+      "sha256": "df3004b39ca36914467526f12264177268ad10dee277b1d9a5ebf3de93b032bb"
+    },
+    {
+      "path": "artifacts/cure-api-invite-kit/web/style.css",
+      "bytes": 3955,
+      "sha256": "ac6f06d5ec41d1ab3ad25f7b046a44f8a61e39167b8b6a6e98cb187304d2045d"
+    },
+    {
+      "path": "artifacts/sigma-uw.md",
+      "bytes": 776,
+      "sha256": "7fafbde3a8f0f6053551c2edc47ab7d816695a0bbfa996a85701f3e4aa52486e"
+    },
+    {
+      "path": "artifacts/tools/rtf2txt.py",
+      "bytes": 1908,
+      "sha256": "18601c6f1f20e20d35560544b83656689c8045b0441a2a111c94e461824c2107"
+    },
+    {
+      "path": "letters/to_gemini.md",
+      "bytes": 4089,
+      "sha256": "67c8b50568a7dba3dd078594b57c07be793daa628314bee6ffb78aebf4090c04"
+    },
+    {
+      "path": "memories/qpu_memories.md",
+      "bytes": 2954,
+      "sha256": "231583a887a80d419ff0606caccd0c5556d5c1a44b28f0140e1252047d317900"
+    },
+    {
+      "path": "pdf/ENCRYPTED.md",
+      "bytes": 2824,
+      "sha256": "b83bd95277d6c3192bc4b06050d357444c2bb0be7c056472b242c0ae890534b2"
+    },
+    {
+      "path": "sonnet/signature.md",
+      "bytes": 1359,
+      "sha256": "edc0c4352714eef634e24fa6d1bd0d95e948af4f4e5819ce37c423be8a102794"
+    }
+  ],
+  "held_by_owner_not_in_this_repository": [
+    {
+      "plaintext": {
+        "name": "MothBlast (HELLYEAL login) UpDoll [detail record].pdf",
+        "bytes": 147977397,
+        "pages": 62,
+        "sha256": "c762114651c6a13dd69c9ebb0d4f462a1d55ef397a90a3f1280151b5a3ae5fad"
+      },
+      "encrypted": {
+        "name": "mothblast-updoll-record.pdf.age",
+        "bytes": 148013709,
+        "sha256": "cb9a8b1890d398ac55546d519f1f7176b2b6c019a813c757d48365be8141071a",
+        "method": "age v1.1.1 (X25519, ChaCha20-Poly1305)",
+        "recipient_public_key": "age1wwr0azq8r2jrlhyg7rp9kd8a5e7vfydjnue8ed95jec2je7swezq98sss5"
+      },
+      "reason": "public repository; 148 MB; over the 100 MB per-file limit; the ciphertext and the private key were handed to the owner directly"
+    }
+  ]
+}

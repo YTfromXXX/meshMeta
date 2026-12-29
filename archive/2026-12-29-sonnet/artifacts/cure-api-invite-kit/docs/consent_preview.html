@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同意画面プレビュー(Cure-API 招待コード)</title>
+<style>
+  :root { --bg:#0b1a5e; --panel:#13298f; --ink:#eef4ff; --sub:#b9cbff; --gold:#ffd25a; --line:#3a56c8; --ok:#8fe6c0; }
+  * { box-sizing: border-box; }
+  [hidden] { display:none !important; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center; padding:16px;
+         background:radial-gradient(circle at 50% 20%, #1c3bb5 0%, var(--bg) 70%); color:var(--ink);
+         font-family:"Hiragino Sans","Noto Sans JP","IPAGothic",system-ui,sans-serif; line-height:1.7; }
+  main { width:100%; max-width:420px; background:rgba(19,41,143,.82); border:1px solid var(--line);
+         border-radius:20px; padding:24px 22px 22px; box-shadow:0 18px 50px rgba(0,0,20,.45); }
+  .candy { display:block; margin:0 auto 6px; width:54px; height:54px; border-radius:50%;
+           background:radial-gradient(circle at 35% 30%, #8fb0ff, #2250d0 60%); border:2px solid #e7efff; position:relative; }
+  .candy::before { content:""; position:absolute; top:-9px; left:19px; width:12px; height:10px; background:var(--gold); border-radius:2px; }
+  h1 { font-size:19px; text-align:center; margin:6px 0 2px; }
+  .lead { text-align:center; color:var(--sub); font-size:14px; margin:0 0 16px; }
+  h2 { font-size:13px; color:var(--gold); margin:16px 0 4px; letter-spacing:.04em; }
+  ul { margin:0; padding-left:1.2em; font-size:14px; }
+  li { margin:2px 0; }
+  .not li::marker { color:var(--ok); }
+  fieldset { border:0; margin:18px 0 0; padding:0; }
+  label { display:flex; gap:10px; align-items:flex-start; padding:12px; margin-bottom:8px; font-size:14px;
+          background:rgba(255,255,255,.06); border:1px solid var(--line); border-radius:12px; cursor:pointer; }
+  label:has(input:checked) { border-color:var(--gold); background:rgba(255,210,90,.10); }
+  input[type=checkbox] { width:22px; height:22px; margin-top:2px; accent-color:#ffd25a; flex:none; }
+  .req { color:var(--gold); }
+  .note { font-size:12.5px; color:var(--sub); margin:12px 2px 14px; }
+  .row { display:flex; gap:10px; }
+  button { flex:1; min-height:48px; border-radius:12px; font-size:16px; font-weight:700; cursor:pointer; border:1px solid var(--line); }
+  #enter { background:var(--gold); color:#1a2150; border-color:var(--gold); }
+  #enter:disabled { background:#4a5aa8; color:#a9b6e8; border-color:#4a5aa8; cursor:not-allowed; }
+  #cancel { background:transparent; color:var(--ink); flex:.6; }
+  button:focus-visible, input:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+  .ver { text-align:center; font-size:11px; color:var(--sub); margin-top:12px; opacity:.8; }
+</style>
+</head>
+<body>
+<main>
+  <span class="candy" aria-hidden="true"></span>
+  <h1>入場の前に、確認させてください</h1>
+  <p class="lead">このサロンは、あなたの許可がないものを集めません。</p>
+
+  <h2>保存するもの</h2>
+  <ul>
+    <li>あなたが入力した招待コード(使用済みの記録として)</li>
+    <li>この端末(アプリ・ブラウザ)だけのランダムなID(固有番号ではありません)</li>
+    <li>あなたの同意の選択(年齢の申告を含む)</li>
+    <li>接続の記録(IPアドレスと日時。不正アクセスを防ぐため)</li>
+  </ul>
+
+  <h2>集めないもの</h2>
+  <ul class="not">
+    <li>ほかのアプリやサイトのCookie</li>
+    <li>広告ID、連絡先、位置情報</li>
+    <li>あなたの購入履歴(連携を自分で選んだ場合を除く)</li>
+  </ul>
+
+  <fieldset>
+    <label><input type="checkbox" id="terms"><span>利用規約とプライバシーの説明に同意します<span class="req">(必須)</span></span></label>
+    <label><input type="checkbox" id="analytics"><span>遊びやすさの改善のため、匿名の操作ログを送ってもよい(任意)</span></label>
+    <label id="ageRow"><input type="checkbox" id="age"><span>18歳以上です</span></label>
+  </fieldset>
+
+  <p class="note">アカウントは、設定からいつでも削除できます。削除すると、サーバーのデータも消えます。</p>
+
+  <div class="row">
+    <button id="cancel" type="button">やめておく</button>
+    <button id="enter" type="button" disabled>入場する</button>
+  </div>
+  <p class="ver">同意の版: 1</p>
+</main>
+<script>
+  // Preview behaviour only. The real rules are enforced by the server (/redeem).
+  const terms = document.getElementById('terms'), age = document.getElementById('age'),
+        enter = document.getElementById('enter'), ageRow = document.getElementById('ageRow');
+  const adult = new URLSearchParams(location.search).get('adult') !== '0';   // ?adult=0 hides the age row
+  if (!adult) ageRow.hidden = true;
+  const sync = () => { enter.disabled = !(terms.checked && (!adult || age.checked)); };
+  terms.addEventListener('change', sync); age.addEventListener('change', sync); sync();
+</script>
+</body>
+</html>

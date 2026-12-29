@@ -1,0 +1,28 @@
+[Unit]
+Description=Cure-API invite server
+After=network.target
+
+[Service]
+User=cure
+Group=cure
+# Keys live in a root-only file; systemd reads it before dropping privileges.
+EnvironmentFile=/etc/cure-invite/env
+# Listens on loopback only. Cloudflare Tunnel (cloudflared) is the only way in.
+# --admin-host: /admin/* answers only for this hostname (setup_vps.sh replaces it with CURE_ADMIN_HOST).
+ExecStart=/usr/bin/python3 /opt/cure-invite/server/invite_server.py --host 127.0.0.1 --port 8787 --db /var/lib/cure-invite/invites.sqlite3 --web-dir /opt/cure-invite/web --client-ip-header CF-Connecting-IP --admin-host admin.cure-api.com
+Restart=on-failure
+RestartSec=3
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/cure-invite
+ProtectKernelTunables=true
+ProtectControlGroups=true
+LockPersonality=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target
